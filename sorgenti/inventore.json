@@ -1,5 +1,5 @@
 {
- "fonte": "Inventore_v2.4.2_FINALE.txt",
+ "fonte": "Inventore_v2.4.3_FINALE.txt",
  "tabella": [
   {
    "liv": 1,
@@ -1899,7 +1899,7 @@
     "righe": [
      "Caratteristiche: For 16, Des 12, Cos —, Int —, Sag 10, Car 1.",
      "Attacco in mischia: Schianto meccanico (1d6 danni contundenti; 20/x2). Conta come un'arma da mischia a una mano (aggiunge il bonus di Forza ai danni) e riceve la sintonia meccanica.",
-     "Chip di difesa V-54: L'automaton ottiene il talento Guardia del corpo (non deve soddisfarne i requisiti) e può usarlo un numero di volte per round pari al bonus di Intelligenza dell'inventore."
+     "Chip di difesa V-54: Quando un attacco colpisce un alleato adiacente, l'automaton può usare un attacco di opportunità per fornire all'alleato un bonus di circostanza di +2 alla CA contro tale attacco, un numero di volte per round pari al bonus di Intelligenza dell'inventore. Il bonus non è cumulabile con quello di Aiutare un altro."
     ]
    },
    "sagittar": {
@@ -3590,7 +3590,7 @@
     },
     {
      "nome": "Esoscheletri da battaglia customizzati",
-     "testo": "Al 6° livello, quando un ingegnere da campo si trova all'interno di un esoscheletro modello leggero, ottiene Correre e Passo leggero come talenti bonus. Quando si trova all'interno di un esoscheletro modello pesante, ottiene Addestramento nelle armature fortificate come talento bonus.",
+     "testo": "Al 6° livello, quando un ingegnere da campo si trova all'interno di un esoscheletro modello leggero, ottiene Correre e Passo leggero come talenti bonus. Quando si trova all'interno di un esoscheletro modello pesante, ottiene Addestramento fortificato in armatura come talento bonus.",
      "sost": "Gadget, optional o dote da inventore al 6° livello",
      "liv": 6
     }

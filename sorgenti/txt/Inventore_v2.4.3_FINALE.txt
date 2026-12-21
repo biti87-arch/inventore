@@ -6,7 +6,7 @@
 
 Inventore
 Accademie, club e organizzazioni varie
-Vol. 2 — Classi   ·   Revisione 2.4.2
+Vol. 2 — Classi   ·   Revisione 2.4.3
 “La magia è un mistero, ma le mie invenzioni sono la prova che il mondo è comprensibile.”
 − Dottor Theobald von Krause
 
@@ -23,7 +23,7 @@ Gadget37
 Doti da inventore44
 Archetipi dell'inventore47
 
-INVENTORE
+Inventore
 “La magia è un mistero, ma le mie invenzioni sono la prova che il mondo è comprensibile.” − Dottor Theobald von Krause
 Mossi dall'incessante desiderio di comprendere e dominare le leggi della natura, gli inventori sono pionieri della rivoluzione tecnologica. Tramite ingranaggi, vapore, magnetismo ed elettricità, danno vita a marchingegni che sfidano persino la magia. Alcuni provengono dalle prestigiose accademie scientifiche, altri sono geni autodidatti emersi dalle officine cittadine, altri ancora vagano per il mondo in cerca di nuove ispirazioni. Ovunque vadano, gli inventori portano con sé la propria officina, i propri mechanus e la propria visione di un futuro in cui la scienza è il vero potere.
 Allineamento: Qualsiasi. Dado Vita: d8. Ricchezza iniziale: 45 mo.
@@ -1145,7 +1145,7 @@ Chip di combattimento 9-B: L'automaton ottiene il talento Attacco poderoso.
 Defensor
 Caratteristiche: For 16, Des 12, Cos —, Int —, Sag 10, Car 1.
 Attacco in mischia: Schianto meccanico (1d6 danni contundenti; 20/x2). Conta come un'arma da mischia a una mano (aggiunge il bonus di Forza ai danni) e riceve la sintonia meccanica.
-Chip di difesa V-54: L'automaton ottiene il talento Guardia del corpo (non deve soddisfarne i requisiti) e può usarlo un numero di volte per round pari al bonus di Intelligenza dell'inventore.
+Chip di difesa V-54: Quando un attacco colpisce un alleato adiacente, l'automaton può usare un attacco di opportunità per fornire all'alleato un bonus di circostanza di +2 alla CA contro tale attacco, un numero di volte per round pari al bonus di Intelligenza dell'inventore. Il bonus non è cumulabile con quello di Aiutare un altro.
 Sagittar
 Caratteristiche: For 12, Des 18, Cos —, Int —, Sag 10, Car 1.
 Attacco in mischia: Schianto (1d3 danni contundenti; 20/x2). Aggiunge il bonus di Forza ai danni. Lo schianto del Sagittar non riceve la sintonia meccanica né capacità speciali.
@@ -1566,7 +1566,7 @@ Specialista delle tecno-armi
 Al 3° livello, un ingegnere da campo ottiene bonus +1 ai tiri per colpire e ai danni con le tecno-armi. Questo bonus aumenta di +1 ogni quattro livelli oltre il 3° (+2 al 7°, +3 al 11°, +4 al 15°, +5 al 19°).
 Privilegio di classe sostituito: Automaton al 3° livello.
 Esoscheletri da battaglia customizzati
-Al 6° livello, quando un ingegnere da campo si trova all'interno di un esoscheletro modello leggero, ottiene Correre e Passo leggero come talenti bonus. Quando si trova all'interno di un esoscheletro modello pesante, ottiene Addestramento nelle armature fortificate come talento bonus.
+Al 6° livello, quando un ingegnere da campo si trova all'interno di un esoscheletro modello leggero, ottiene Correre e Passo leggero come talenti bonus. Quando si trova all'interno di un esoscheletro modello pesante, ottiene Addestramento fortificato in armatura come talento bonus.
 Privilegio di classe sostituito: Gadget, optional o dote da inventore al 6° livello.
 Mechautarca
 I mechautarchi sono geniali creatori di mechanus e di automaton che usano innovazioni tecnologiche ancora più sorprendenti di quelle che il mondo abbia conosciuto finora.

@@ -62,3 +62,6 @@ Fonte: `Inventore_v2.4.1_FINALE.docx` (dal 13/10/2026; prima `Inventore_v2.4_FIN
 - Fonte sostituita con `Inventore_v2.4.1_FINALE.docx` (A4, correzioni B2–B9 di `Inventore_v2.4.1_design_v1.md`).
 - Parser: la frase introduttiva degli archetipi («Salvo diversamente indicato…») non c'è più; il parser la tratta come facoltativa.
 - Testi cambiati nell'app: Sub-routine di emergenza (immune alle Ferite gravi per quel turno), Sifone assassino (0 Punti Fatica e 0 Punti Ferita), Copertura oleosa (+8 alla DMC contro lottare), Contrappesi «Minerva» (+1 al BMC per Spingere), Camuffamento tecnologico (senza «AoE»), tag in maiuscolo dopo «effetto/effetti di». Conteggi invariati.
+
+## Aggiornamento del 21/12/2026 — manuale v2.4.3
+- Fonte `Inventore_v2.4.3_FINALE.docx`. Cambiano due testi: Chip di difesa V-54 (Defensor) e il talento Addestramento fortificato in armatura (Ingegnere da campo, 6° livello). Nessun calcolo cambiato.
